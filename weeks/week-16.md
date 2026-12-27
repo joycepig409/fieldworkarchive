@@ -74,7 +74,7 @@ permalink: /weeks/week-16/
 
 **概念發想、機構設計、3D建模、陶瓷製作、影像紀錄：** 張宇蕎
 
-**參考文獻： **
+**參考文獻：**
 
 [1] Barad, K. (2012). Nature’s queer performativity. Women, Gender & Research, (1–2), 25–53.
 
