@@ -30,9 +30,16 @@ permalink: /weeks/week-16/
 展演具有近似探訪與追思的情境感，觀眾像是被邀請來探訪的朋友。不需事先理解關於死亡、腸道微生物及糞便微菌叢移植的設定。相較於直接向觀眾解釋這座花園的意義，更希望大家先與它相處一小段時間。
 
 ## DOCUMENTATION｜作品紀錄
-
-
-
+![圖片說明]({{ '/assets/images/W16_1.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/W16_2.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/W16_3.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/W16_4.jpg' | relative_url }})
+![圖片說明]({{ '/assets/images/W16_5.jpg' | relative_url }})
+<video controls playsinline preload="metadata" style="width: 100%;">
+  <source
+    src="{{ '/assets/images/timelapse60xCompressed.mp4' | relative_url }}"
+    type="video/mp4">
+</video>
 ## FIELDWORK BECAME FORM｜田野如何成為形式？
 
 
