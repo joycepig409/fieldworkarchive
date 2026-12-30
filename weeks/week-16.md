@@ -35,7 +35,7 @@ permalink: /weeks/week-16/
 ![圖片說明]({{ '/assets/images/W16_3.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/W16_4.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/W16_5.jpg' | relative_url }})
-<video controls playsinline preload="metadata" style="width: 100%;">
+<video controls playsinline preload="metadata" style="width: 70%;">
   <source
     src="{{ '/assets/images/timelapse60xCompressed.mp4' | relative_url }}"
     type="video/mp4">
