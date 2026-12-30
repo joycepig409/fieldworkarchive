@@ -13,7 +13,7 @@ permalink: /weeks/week-16/
 
 * **作品名稱：** 《我將在你們裡面生長成花園》Within You, I Shall Grow into Gardens
 * **媒材／形式：** 複合媒材（熟料土、吲哚、水、積層製造物件、蠕動幫浦）
-* **尺寸或時間長度：** 雕塑尺寸約25 x 25 x 9 cm；展演約5分鐘
+* **尺寸或時間長度：** 雕塑尺寸約25 x 25 x 39 cm；展演約5分鐘
 * **發生或展示的場域：** 國立陽明交通大學應藝所HA314教室 田野寫生期末發表
 * **創作年份：** 2026
 
@@ -35,7 +35,7 @@ permalink: /weeks/week-16/
 ![圖片說明]({{ '/assets/images/W16_3.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/W16_4.jpg' | relative_url }})
 ![圖片說明]({{ '/assets/images/W16_5.jpg' | relative_url }})
-<video controls playsinline preload="metadata" style="width: 70%;">
+<video controls playsinline preload="metadata" style="width: 69%;">
   <source
     src="{{ '/assets/images/timelapse60xCompressed.mp4' | relative_url }}"
     type="video/mp4">
